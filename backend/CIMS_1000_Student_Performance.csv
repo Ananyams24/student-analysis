@@ -1,0 +1,1001 @@
+REGNO,NAME,BRANCH,SEMESTER,SUBJECT1,SUBJECT2,SUBJECT3,SUBJECT4,SUBJECT5,ATTENDANCE,INTERNAL_MARKS
+CIMS260001,Aarav Gowda,Computer Science,1,43,26,26,41,48,90,12
+CIMS260002,Ananya Menon,Information Science,1,46,40,55,33,50,67,18
+CIMS260003,Rahul Jain,Electronics,1,82,79,59,58,55,64,23
+CIMS260004,Priya N,Electrical,1,71,71,73,62,81,68,28
+CIMS260005,Sneha Reddy,Mechanical,1,58,71,59,80,81,51,27
+CIMS260006,Arjun Joshi,Civil,1,50,51,76,42,68,59,18
+CIMS260007,Meera Murthy,Artificial Intelligence,1,65,65,62,43,78,66,18
+CIMS260008,Kiran S,Data Science,1,54,45,45,82,65,65,21
+CIMS260009,Divya Nair,Computer Science and Engineering,1,54,90,87,79,78,51,21
+CIMS260010,Rohit Patel,Cyber Security,1,95,88,89,96,90,62,26
+CIMS260011,Pooja Naik,Computer Science,2,25,19,18,32,21,90,28
+CIMS260012,Vikram M,Information Science,2,56,36,46,43,32,70,17
+CIMS260013,Neha Rao,Electronics,2,73,63,64,73,81,65,17
+CIMS260014,Aditya Hegde,Electrical,2,75,71,63,57,70,93,30
+CIMS260015,Kavya Bhat,Mechanical,2,79,60,81,80,78,94,26
+CIMS260016,Sanjay Pai,Civil,2,83,42,54,43,46,69,26
+CIMS260017,Ishita G,Artificial Intelligence,2,77,80,71,72,55,96,25
+CIMS260018,Manoj Iyer,Data Science,2,45,90,59,90,80,56,12
+CIMS260019,Aisha Das,Computer Science and Engineering,2,56,94,89,69,71,100,12
+CIMS260020,Varun Kulkarni,Cyber Security,2,91,96,91,88,98,93,26
+CIMS260021,Riya P,Computer Science,3,43,23,27,28,25,48,20
+CIMS260022,Nikhil Shetty,Information Science,3,44,43,36,35,56,85,20
+CIMS260023,Swathi Singh,Electronics,3,70,59,76,56,74,80,19
+CIMS260024,Harish Khan,Electrical,3,58,75,78,64,73,58,24
+CIMS260025,Sahana R,Mechanical,3,69,76,55,69,76,85,16
+CIMS260026,Akash Kumar,Civil,3,69,89,49,58,45,67,29
+CIMS260027,Deepa Verma,Artificial Intelligence,3,45,80,60,88,69,96,16
+CIMS260028,Pranav Gupta,Data Science,3,45,52,63,58,86,52,17
+CIMS260029,Shreya Acharya,Computer Science and Engineering,3,51,45,58,47,60,96,25
+CIMS260030,Abhishek Sharma,Cyber Security,3,99,93,95,99,96,57,18
+CIMS260031,Bhavana Gowda,Computer Science,4,24,48,45,22,46,88,18
+CIMS260032,Darshan Menon,Information Science,4,35,55,43,44,48,84,14
+CIMS260033,Keerthana Jain,Electronics,4,68,79,76,62,70,86,14
+CIMS260034,Mohan N,Electrical,4,71,71,79,66,65,49,25
+CIMS260035,Nandini Reddy,Mechanical,4,72,57,63,57,80,59,22
+CIMS260036,Tejas Joshi,Civil,4,61,84,62,45,59,54,23
+CIMS260037,Lavanya Murthy,Artificial Intelligence,4,49,86,45,45,62,70,26
+CIMS260038,Suresh S,Data Science,4,42,69,59,85,74,72,25
+CIMS260039,Apoorva Nair,Computer Science and Engineering,4,55,76,70,63,74,84,18
+CIMS260040,Yash Patel,Cyber Security,4,94,91,97,93,89,77,14
+CIMS260041,Rashmi Naik,Computer Science,5,27,45,23,31,26,66,29
+CIMS260042,Chandan M,Information Science,5,39,36,40,55,34,79,22
+CIMS260043,Aditi Rao,Electronics,5,60,57,82,57,77,85,12
+CIMS260044,Girish Hegde,Electrical,5,59,64,58,74,59,50,26
+CIMS260045,Tanvi Bhat,Mechanical,5,67,78,73,68,66,81,15
+CIMS260046,Madhav Pai,Civil,5,87,60,52,73,89,91,13
+CIMS260047,Sowmya G,Artificial Intelligence,5,91,94,75,42,93,94,13
+CIMS260048,Rakesh Iyer,Data Science,5,76,70,81,42,76,53,13
+CIMS260049,Nisha Das,Computer Science and Engineering,5,70,42,63,69,55,81,27
+CIMS260050,Chetan Kulkarni,Cyber Security,5,92,89,98,95,94,71,29
+CIMS260051,Aarav N,Computer Science,6,45,45,38,34,36,77,16
+CIMS260052,Ananya Reddy,Information Science,6,48,43,41,48,38,89,27
+CIMS260053,Rahul Joshi,Electronics,6,61,70,82,70,68,56,24
+CIMS260054,Priya Murthy,Electrical,6,70,72,73,81,72,52,25
+CIMS260055,Sneha S,Mechanical,6,73,76,80,75,65,53,19
+CIMS260056,Arjun Nair,Civil,6,58,71,71,85,52,83,29
+CIMS260057,Meera Patel,Artificial Intelligence,6,75,58,42,72,82,67,28
+CIMS260058,Kiran Naik,Data Science,6,75,90,45,43,61,51,12
+CIMS260059,Divya M,Computer Science and Engineering,6,66,85,58,63,46,93,27
+CIMS260060,Rohit Rao,Cyber Security,6,88,98,89,89,93,55,13
+CIMS260061,Pooja Hegde,Computer Science,7,38,40,30,41,23,86,22
+CIMS260062,Vikram Bhat,Information Science,7,47,42,39,50,39,66,23
+CIMS260063,Neha Pai,Electronics,7,67,60,80,57,57,60,17
+CIMS260064,Aditya G,Electrical,7,60,75,74,82,56,52,25
+CIMS260065,Kavya Iyer,Mechanical,7,61,59,67,72,66,64,19
+CIMS260066,Sanjay Das,Civil,7,69,66,43,49,63,60,26
+CIMS260067,Ishita Kulkarni,Artificial Intelligence,7,75,67,44,82,61,64,15
+CIMS260068,Manoj P,Data Science,7,42,84,79,55,62,85,26
+CIMS260069,Aisha Shetty,Computer Science and Engineering,7,66,68,53,63,60,100,12
+CIMS260070,Varun Singh,Cyber Security,7,94,97,96,97,90,69,23
+CIMS260071,Riya Khan,Computer Science,8,28,45,27,41,45,94,23
+CIMS260072,Nikhil R,Information Science,8,56,43,46,56,52,90,17
+CIMS260073,Swathi Kumar,Electronics,8,76,56,55,78,61,77,19
+CIMS260074,Harish Verma,Electrical,8,62,63,78,72,69,80,28
+CIMS260075,Sahana Gupta,Mechanical,8,67,77,82,73,74,75,25
+CIMS260076,Akash Acharya,Civil,8,77,86,66,59,49,82,22
+CIMS260077,Deepa Sharma,Artificial Intelligence,8,77,80,83,52,60,50,16
+CIMS260078,Pranav Gowda,Data Science,8,64,91,45,85,59,73,17
+CIMS260079,Shreya Menon,Computer Science and Engineering,8,85,75,43,83,76,75,27
+CIMS260080,Abhishek Jain,Cyber Security,8,96,88,88,99,93,69,20
+CIMS260081,Bhavana N,Computer Science,1,31,19,28,33,24,72,29
+CIMS260082,Darshan Reddy,Information Science,1,56,50,54,34,49,96,20
+CIMS260083,Keerthana Joshi,Electronics,1,76,77,71,68,77,50,30
+CIMS260084,Mohan Murthy,Electrical,1,78,64,66,74,82,66,18
+CIMS260085,Nandini S,Mechanical,1,77,73,68,63,55,99,12
+CIMS260086,Tejas Nair,Civil,1,86,89,89,75,55,61,22
+CIMS260087,Lavanya Patel,Artificial Intelligence,1,84,54,85,82,72,65,14
+CIMS260088,Suresh Naik,Data Science,1,70,47,71,45,85,84,26
+CIMS260089,Apoorva M,Computer Science and Engineering,1,48,57,70,66,72,54,22
+CIMS260090,Yash Rao,Cyber Security,1,96,92,93,97,90,56,29
+CIMS260091,Rashmi Hegde,Computer Science,2,31,23,29,23,48,67,30
+CIMS260092,Chandan Bhat,Information Science,2,35,49,55,54,46,67,26
+CIMS260093,Aditi Pai,Electronics,2,60,72,82,71,60,64,15
+CIMS260094,Girish G,Electrical,2,57,61,61,56,66,88,12
+CIMS260095,Tanvi Iyer,Mechanical,2,81,81,75,55,56,55,19
+CIMS260096,Madhav Das,Civil,2,65,77,72,43,81,80,13
+CIMS260097,Sowmya Kulkarni,Artificial Intelligence,2,61,86,82,92,62,83,27
+CIMS260098,Rakesh P,Data Science,2,50,90,87,87,75,51,13
+CIMS260099,Nisha Shetty,Computer Science and Engineering,2,49,86,82,59,42,56,27
+CIMS260100,Chetan Singh,Cyber Security,2,90,97,89,90,89,53,13
+CIMS260101,Aarav Murthy,Computer Science,3,39,39,39,26,46,85,30
+CIMS260102,Ananya S,Information Science,3,38,48,45,32,36,53,21
+CIMS260103,Rahul Nair,Electronics,3,60,72,78,71,81,50,17
+CIMS260104,Priya Patel,Electrical,3,78,78,74,74,80,77,22
+CIMS260105,Sneha Naik,Mechanical,3,77,68,62,74,73,50,16
+CIMS260106,Arjun M,Civil,3,56,73,60,87,70,81,24
+CIMS260107,Meera Rao,Artificial Intelligence,3,51,57,67,71,90,64,16
+CIMS260108,Kiran Hegde,Data Science,3,90,63,68,54,85,62,14
+CIMS260109,Divya Bhat,Computer Science and Engineering,3,52,74,71,74,46,77,18
+CIMS260110,Rohit Pai,Cyber Security,3,97,96,95,95,97,84,14
+CIMS260111,Pooja G,Computer Science,4,19,22,36,27,32,97,21
+CIMS260112,Vikram Iyer,Information Science,4,48,56,48,38,52,98,30
+CIMS260113,Neha Das,Electronics,4,82,73,65,74,57,81,22
+CIMS260114,Aditya Kulkarni,Electrical,4,75,78,82,66,63,88,16
+CIMS260115,Kavya P,Mechanical,4,63,69,66,70,58,49,28
+CIMS260116,Sanjay Shetty,Civil,4,64,57,52,52,64,85,20
+CIMS260117,Ishita Singh,Artificial Intelligence,4,84,55,53,72,71,83,27
+CIMS260118,Manoj Khan,Data Science,4,86,48,46,94,92,58,15
+CIMS260119,Aisha R,Computer Science and Engineering,4,46,87,52,48,54,54,16
+CIMS260120,Varun Kumar,Cyber Security,4,96,88,92,97,93,75,16
+CIMS260121,Riya Verma,Computer Science,5,41,23,22,41,43,94,12
+CIMS260122,Nikhil Gupta,Information Science,5,50,41,32,40,58,78,12
+CIMS260123,Swathi Acharya,Electronics,5,63,73,67,63,66,66,14
+CIMS260124,Harish Sharma,Electrical,5,69,77,70,62,56,85,28
+CIMS260125,Sahana Gowda,Mechanical,5,71,73,64,64,81,95,19
+CIMS260126,Akash Menon,Civil,5,92,46,65,82,64,54,29
+CIMS260127,Deepa Jain,Artificial Intelligence,5,72,76,57,80,52,75,21
+CIMS260128,Pranav N,Data Science,5,81,45,72,89,84,71,20
+CIMS260129,Shreya Reddy,Computer Science and Engineering,5,54,64,71,94,43,100,16
+CIMS260130,Abhishek Joshi,Cyber Security,5,94,97,89,88,94,91,29
+CIMS260131,Bhavana Murthy,Computer Science,6,47,42,28,43,41,92,20
+CIMS260132,Darshan S,Information Science,6,37,41,48,40,45,62,30
+CIMS260133,Keerthana Nair,Electronics,6,55,73,73,57,72,59,27
+CIMS260134,Mohan Patel,Electrical,6,77,71,65,73,58,85,18
+CIMS260135,Nandini Naik,Mechanical,6,62,67,77,72,55,94,23
+CIMS260136,Tejas M,Civil,6,49,55,89,54,64,56,28
+CIMS260137,Lavanya Rao,Artificial Intelligence,6,67,52,43,82,42,78,13
+CIMS260138,Suresh Hegde,Data Science,6,75,72,69,64,72,88,25
+CIMS260139,Apoorva Bhat,Computer Science and Engineering,6,72,59,88,48,42,83,22
+CIMS260140,Yash Pai,Cyber Security,6,88,97,93,90,91,100,27
+CIMS260141,Rashmi G,Computer Science,7,44,43,21,30,39,89,24
+CIMS260142,Chandan Iyer,Information Science,7,54,35,56,58,38,95,24
+CIMS260143,Aditi Das,Electronics,7,68,64,59,60,67,61,30
+CIMS260144,Girish Kulkarni,Electrical,7,76,56,71,61,60,91,14
+CIMS260145,Tanvi P,Mechanical,7,65,74,61,69,79,65,15
+CIMS260146,Madhav Shetty,Civil,7,42,42,74,92,79,68,16
+CIMS260147,Sowmya Singh,Artificial Intelligence,7,76,75,68,89,65,55,20
+CIMS260148,Rakesh Khan,Data Science,7,70,93,69,50,50,76,26
+CIMS260149,Nisha R,Computer Science and Engineering,7,53,91,65,81,53,76,19
+CIMS260150,Chetan Kumar,Cyber Security,7,94,90,99,93,96,91,26
+CIMS260151,Aarav Patel,Computer Science,8,25,40,18,39,27,63,16
+CIMS260152,Ananya Naik,Information Science,8,52,47,37,44,52,89,12
+CIMS260153,Rahul M,Electronics,8,58,61,55,59,63,68,14
+CIMS260154,Priya Rao,Electrical,8,69,81,81,81,63,87,26
+CIMS260155,Sneha Hegde,Mechanical,8,81,71,58,60,60,84,20
+CIMS260156,Arjun Bhat,Civil,8,76,45,48,62,45,97,23
+CIMS260157,Meera Pai,Artificial Intelligence,8,66,79,87,69,69,67,25
+CIMS260158,Kiran G,Data Science,8,78,86,48,54,70,49,26
+CIMS260159,Divya Iyer,Computer Science and Engineering,8,75,42,73,70,50,55,16
+CIMS260160,Rohit Das,Cyber Security,8,89,89,96,95,99,64,20
+CIMS260161,Pooja Kulkarni,Computer Science,1,21,27,43,29,47,52,29
+CIMS260162,Vikram P,Information Science,1,42,50,57,40,51,63,26
+CIMS260163,Neha Shetty,Electronics,1,62,64,55,81,81,82,29
+CIMS260164,Aditya Singh,Electrical,1,81,80,80,72,57,81,20
+CIMS260165,Kavya Khan,Mechanical,1,57,62,55,68,67,73,16
+CIMS260166,Sanjay R,Civil,1,48,78,66,72,64,71,15
+CIMS260167,Ishita Kumar,Artificial Intelligence,1,70,56,45,90,79,81,27
+CIMS260168,Manoj Verma,Data Science,1,73,88,65,45,72,81,20
+CIMS260169,Aisha Gupta,Computer Science and Engineering,1,72,90,48,86,72,48,26
+CIMS260170,Varun Acharya,Cyber Security,1,94,94,88,91,99,77,22
+CIMS260171,Riya Sharma,Computer Science,2,47,45,23,35,46,79,26
+CIMS260172,Nikhil Gowda,Information Science,2,32,45,54,52,44,81,16
+CIMS260173,Swathi Menon,Electronics,2,64,76,72,74,64,58,16
+CIMS260174,Harish Jain,Electrical,2,77,57,80,75,67,94,16
+CIMS260175,Sahana N,Mechanical,2,60,77,62,71,58,80,16
+CIMS260176,Akash Reddy,Civil,2,94,51,75,45,46,54,28
+CIMS260177,Deepa Joshi,Artificial Intelligence,2,61,49,81,54,54,80,22
+CIMS260178,Pranav Murthy,Data Science,2,76,56,68,65,48,69,24
+CIMS260179,Shreya S,Computer Science and Engineering,2,43,92,93,93,90,68,25
+CIMS260180,Abhishek Nair,Cyber Security,2,97,89,98,96,91,50,26
+CIMS260181,Bhavana Patel,Computer Science,3,32,23,31,46,38,58,21
+CIMS260182,Darshan Naik,Information Science,3,37,34,51,32,45,72,26
+CIMS260183,Keerthana M,Electronics,3,58,74,65,82,57,56,25
+CIMS260184,Mohan Rao,Electrical,3,61,74,60,69,78,73,13
+CIMS260185,Nandini Hegde,Mechanical,3,77,72,56,61,60,73,29
+CIMS260186,Tejas Bhat,Civil,3,81,80,93,86,49,74,20
+CIMS260187,Lavanya Pai,Artificial Intelligence,3,45,56,70,68,88,64,19
+CIMS260188,Suresh G,Data Science,3,55,66,87,46,67,62,18
+CIMS260189,Apoorva Iyer,Computer Science and Engineering,3,85,48,60,48,94,75,15
+CIMS260190,Yash Das,Cyber Security,3,88,92,91,93,90,55,23
+CIMS260191,Rashmi Kulkarni,Computer Science,4,38,44,32,18,35,60,22
+CIMS260192,Chandan P,Information Science,4,38,58,50,46,32,98,29
+CIMS260193,Aditi Shetty,Electronics,4,56,63,77,79,74,84,24
+CIMS260194,Girish Singh,Electrical,4,60,70,75,56,56,58,25
+CIMS260195,Tanvi Khan,Mechanical,4,78,82,67,71,61,91,22
+CIMS260196,Madhav R,Civil,4,61,50,73,56,46,92,22
+CIMS260197,Sowmya Kumar,Artificial Intelligence,4,60,86,82,48,84,50,12
+CIMS260198,Rakesh Verma,Data Science,4,47,86,55,76,91,64,28
+CIMS260199,Nisha Gupta,Computer Science and Engineering,4,52,88,49,83,76,76,22
+CIMS260200,Chetan Acharya,Cyber Security,4,91,88,98,92,91,71,18
+CIMS260201,Aarav Rao,Computer Science,5,36,46,25,44,33,79,12
+CIMS260202,Ananya Hegde,Information Science,5,54,47,50,50,47,53,16
+CIMS260203,Rahul Bhat,Electronics,5,70,74,82,77,79,85,29
+CIMS260204,Priya Pai,Electrical,5,71,58,81,55,79,69,21
+CIMS260205,Sneha G,Mechanical,5,67,63,65,76,64,63,17
+CIMS260206,Arjun Iyer,Civil,5,57,71,89,52,55,84,23
+CIMS260207,Meera Das,Artificial Intelligence,5,65,83,59,93,69,54,13
+CIMS260208,Kiran Kulkarni,Data Science,5,73,90,74,64,88,84,13
+CIMS260209,Divya P,Computer Science and Engineering,5,76,64,45,64,51,93,24
+CIMS260210,Rohit Shetty,Cyber Security,5,97,90,98,93,88,86,12
+CIMS260211,Pooja Singh,Computer Science,6,34,31,47,20,44,54,12
+CIMS260212,Vikram Khan,Information Science,6,47,35,46,40,56,54,25
+CIMS260213,Neha R,Electronics,6,63,62,62,64,66,76,13
+CIMS260214,Aditya Kumar,Electrical,6,75,58,76,80,58,87,14
+CIMS260215,Kavya Verma,Mechanical,6,70,67,56,68,58,73,12
+CIMS260216,Sanjay Gupta,Civil,6,60,53,44,49,45,75,12
+CIMS260217,Ishita Acharya,Artificial Intelligence,6,43,62,51,46,89,52,29
+CIMS260218,Manoj Sharma,Data Science,6,54,50,77,70,85,48,18
+CIMS260219,Aisha Gowda,Computer Science and Engineering,6,85,60,84,51,51,89,25
+CIMS260220,Varun Menon,Cyber Security,6,92,88,93,98,95,52,29
+CIMS260221,Riya Jain,Computer Science,7,45,36,18,22,28,73,16
+CIMS260222,Nikhil N,Information Science,7,52,38,57,49,38,93,30
+CIMS260223,Swathi Reddy,Electronics,7,70,55,59,75,79,88,27
+CIMS260224,Harish Joshi,Electrical,7,75,73,55,58,80,93,19
+CIMS260225,Sahana Murthy,Mechanical,7,78,76,63,66,64,85,24
+CIMS260226,Akash S,Civil,7,46,77,80,62,42,51,19
+CIMS260227,Deepa Nair,Artificial Intelligence,7,49,94,73,57,58,81,16
+CIMS260228,Pranav Patel,Data Science,7,54,71,52,69,57,69,28
+CIMS260229,Shreya Naik,Computer Science and Engineering,7,54,45,81,47,58,65,14
+CIMS260230,Abhishek M,Cyber Security,7,95,88,96,97,97,69,27
+CIMS260231,Bhavana Rao,Computer Science,8,18,38,34,27,21,82,29
+CIMS260232,Darshan Hegde,Information Science,8,39,50,36,47,46,83,18
+CIMS260233,Keerthana Bhat,Electronics,8,75,58,57,68,76,97,18
+CIMS260234,Mohan Pai,Electrical,8,56,64,56,65,67,71,20
+CIMS260235,Nandini G,Mechanical,8,61,73,58,56,57,75,12
+CIMS260236,Tejas Iyer,Civil,8,68,84,55,63,50,66,26
+CIMS260237,Lavanya Das,Artificial Intelligence,8,93,89,51,65,89,69,30
+CIMS260238,Suresh Kulkarni,Data Science,8,49,86,90,89,51,54,14
+CIMS260239,Apoorva P,Computer Science and Engineering,8,82,92,74,90,61,79,28
+CIMS260240,Yash Shetty,Cyber Security,8,89,98,88,90,88,64,14
+CIMS260241,Rashmi Singh,Computer Science,1,19,34,24,24,19,54,16
+CIMS260242,Chandan Khan,Information Science,1,49,52,56,53,32,89,25
+CIMS260243,Aditi R,Electronics,1,80,59,72,64,77,66,24
+CIMS260244,Girish Kumar,Electrical,1,65,66,82,80,81,61,24
+CIMS260245,Tanvi Verma,Mechanical,1,78,73,80,72,71,91,13
+CIMS260246,Madhav Gupta,Civil,1,56,88,86,42,75,65,28
+CIMS260247,Sowmya Acharya,Artificial Intelligence,1,91,66,74,83,91,99,17
+CIMS260248,Rakesh Sharma,Data Science,1,81,76,62,58,78,61,29
+CIMS260249,Nisha Gowda,Computer Science and Engineering,1,71,49,57,48,64,73,26
+CIMS260250,Chetan Menon,Cyber Security,1,93,97,96,99,88,75,29
+CIMS260251,Aarav Pai,Computer Science,2,37,35,36,28,25,60,13
+CIMS260252,Ananya G,Information Science,2,41,46,46,55,32,58,23
+CIMS260253,Rahul Iyer,Electronics,2,74,62,67,68,64,82,29
+CIMS260254,Priya Das,Electrical,2,57,58,56,79,76,53,20
+CIMS260255,Sneha Kulkarni,Mechanical,2,62,81,79,81,61,64,25
+CIMS260256,Arjun P,Civil,2,82,46,87,55,44,91,27
+CIMS260257,Meera Shetty,Artificial Intelligence,2,66,45,77,84,77,59,13
+CIMS260258,Kiran Singh,Data Science,2,59,77,62,62,77,63,18
+CIMS260259,Divya Khan,Computer Science and Engineering,2,64,84,56,54,89,59,19
+CIMS260260,Rohit R,Cyber Security,2,98,93,94,90,99,99,24
+CIMS260261,Pooja Kumar,Computer Science,3,22,18,34,38,26,59,15
+CIMS260262,Vikram Verma,Information Science,3,41,53,58,53,38,71,23
+CIMS260263,Neha Gupta,Electronics,3,59,58,64,65,75,91,16
+CIMS260264,Aditya Acharya,Electrical,3,60,79,55,76,69,80,15
+CIMS260265,Kavya Sharma,Mechanical,3,58,67,70,81,77,64,12
+CIMS260266,Sanjay Gowda,Civil,3,52,91,42,50,74,50,23
+CIMS260267,Ishita Menon,Artificial Intelligence,3,62,73,91,67,87,55,30
+CIMS260268,Manoj Jain,Data Science,3,88,89,92,42,90,57,23
+CIMS260269,Aisha N,Computer Science and Engineering,3,78,75,58,92,75,85,14
+CIMS260270,Varun Reddy,Cyber Security,3,98,94,93,98,89,97,26
+CIMS260271,Riya Joshi,Computer Science,4,45,41,26,46,42,99,27
+CIMS260272,Nikhil Murthy,Information Science,4,51,44,41,43,39,91,18
+CIMS260273,Swathi S,Electronics,4,58,62,74,72,58,55,18
+CIMS260274,Harish Nair,Electrical,4,70,79,69,63,57,68,12
+CIMS260275,Sahana Patel,Mechanical,4,66,72,59,67,78,85,19
+CIMS260276,Akash Naik,Civil,4,84,45,47,83,82,78,30
+CIMS260277,Deepa M,Artificial Intelligence,4,69,65,68,69,43,77,25
+CIMS260278,Pranav Rao,Data Science,4,69,46,73,51,86,55,30
+CIMS260279,Shreya Hegde,Computer Science and Engineering,4,46,43,57,53,49,87,20
+CIMS260280,Abhishek Bhat,Cyber Security,4,91,98,96,96,94,84,22
+CIMS260281,Bhavana Pai,Computer Science,5,22,32,20,27,41,75,16
+CIMS260282,Darshan G,Information Science,5,49,41,46,52,32,96,13
+CIMS260283,Keerthana Iyer,Electronics,5,72,78,61,64,73,96,29
+CIMS260284,Mohan Das,Electrical,5,64,58,56,70,73,94,16
+CIMS260285,Nandini Kulkarni,Mechanical,5,57,64,68,77,63,94,25
+CIMS260286,Tejas P,Civil,5,86,92,84,75,65,99,29
+CIMS260287,Lavanya Shetty,Artificial Intelligence,5,80,79,56,76,48,89,23
+CIMS260288,Suresh Singh,Data Science,5,57,68,64,48,68,81,12
+CIMS260289,Apoorva Khan,Computer Science and Engineering,5,56,94,77,94,89,82,21
+CIMS260290,Yash R,Cyber Security,5,94,98,99,91,98,58,25
+CIMS260291,Rashmi Kumar,Computer Science,6,19,48,47,46,43,50,21
+CIMS260292,Chandan Verma,Information Science,6,56,53,51,49,55,54,24
+CIMS260293,Aditi Gupta,Electronics,6,56,71,68,57,71,64,19
+CIMS260294,Girish Acharya,Electrical,6,73,81,60,66,55,53,22
+CIMS260295,Tanvi Sharma,Mechanical,6,80,82,75,66,75,85,27
+CIMS260296,Madhav Gowda,Civil,6,55,70,51,83,49,86,25
+CIMS260297,Sowmya Menon,Artificial Intelligence,6,55,47,59,66,57,100,23
+CIMS260298,Rakesh Jain,Data Science,6,46,62,79,46,66,88,25
+CIMS260299,Nisha N,Computer Science and Engineering,6,77,66,87,85,89,93,15
+CIMS260300,Chetan Reddy,Cyber Security,6,93,91,95,99,94,78,18
+CIMS260301,Aarav Das,Computer Science,7,42,33,25,41,39,84,19
+CIMS260302,Ananya Kulkarni,Information Science,7,53,41,41,40,45,53,12
+CIMS260303,Rahul P,Electronics,7,60,66,76,68,69,100,14
+CIMS260304,Priya Shetty,Electrical,7,56,70,82,70,58,78,30
+CIMS260305,Sneha Singh,Mechanical,7,60,74,67,55,59,83,13
+CIMS260306,Arjun Khan,Civil,7,71,53,56,92,77,77,23
+CIMS260307,Meera R,Artificial Intelligence,7,93,44,72,50,89,88,28
+CIMS260308,Kiran Kumar,Data Science,7,85,52,65,50,68,60,30
+CIMS260309,Divya Verma,Computer Science and Engineering,7,76,67,49,63,69,81,25
+CIMS260310,Rohit Gupta,Cyber Security,7,99,96,91,98,98,77,27
+CIMS260311,Pooja Acharya,Computer Science,8,43,44,46,19,43,81,26
+CIMS260312,Vikram Sharma,Information Science,8,39,41,45,57,52,53,18
+CIMS260313,Neha Gowda,Electronics,8,61,82,57,66,59,85,26
+CIMS260314,Aditya Menon,Electrical,8,76,65,64,64,56,61,25
+CIMS260315,Kavya Jain,Mechanical,8,63,64,66,61,80,59,15
+CIMS260316,Sanjay N,Civil,8,67,50,62,43,79,59,19
+CIMS260317,Ishita Reddy,Artificial Intelligence,8,85,73,58,51,84,96,24
+CIMS260318,Manoj Joshi,Data Science,8,59,44,63,86,66,93,15
+CIMS260319,Aisha Murthy,Computer Science and Engineering,8,52,65,78,42,49,83,26
+CIMS260320,Varun S,Cyber Security,8,94,97,96,89,97,65,24
+CIMS260321,Riya Nair,Computer Science,1,44,37,46,36,35,79,13
+CIMS260322,Nikhil Patel,Information Science,1,41,32,46,48,46,59,15
+CIMS260323,Swathi Naik,Electronics,1,72,62,59,55,71,66,23
+CIMS260324,Harish M,Electrical,1,57,59,62,60,72,84,17
+CIMS260325,Sahana Rao,Mechanical,1,57,59,69,70,74,63,29
+CIMS260326,Akash Hegde,Civil,1,56,78,68,84,53,100,28
+CIMS260327,Deepa Bhat,Artificial Intelligence,1,91,71,85,53,47,75,16
+CIMS260328,Pranav Pai,Data Science,1,89,45,77,72,82,94,17
+CIMS260329,Shreya G,Computer Science and Engineering,1,42,81,43,83,81,78,24
+CIMS260330,Abhishek Iyer,Cyber Security,1,88,91,99,97,98,74,23
+CIMS260331,Bhavana Das,Computer Science,2,20,47,21,37,18,63,17
+CIMS260332,Darshan Kulkarni,Information Science,2,54,57,56,43,52,50,29
+CIMS260333,Keerthana P,Electronics,2,55,57,57,62,61,68,16
+CIMS260334,Mohan Shetty,Electrical,2,62,55,61,57,59,82,19
+CIMS260335,Nandini Singh,Mechanical,2,72,59,64,74,60,59,27
+CIMS260336,Tejas Khan,Civil,2,43,46,67,89,74,90,27
+CIMS260337,Lavanya R,Artificial Intelligence,2,45,50,48,70,50,90,25
+CIMS260338,Suresh Kumar,Data Science,2,67,55,61,85,92,82,16
+CIMS260339,Apoorva Verma,Computer Science and Engineering,2,85,48,81,76,47,66,30
+CIMS260340,Yash Gupta,Cyber Security,2,97,92,90,98,89,79,18
+CIMS260341,Rashmi Acharya,Computer Science,3,38,39,20,24,45,63,20
+CIMS260342,Chandan Sharma,Information Science,3,58,39,58,32,39,68,17
+CIMS260343,Aditi Gowda,Electronics,3,75,74,73,69,77,51,27
+CIMS260344,Girish Menon,Electrical,3,56,67,74,67,75,70,26
+CIMS260345,Tanvi Jain,Mechanical,3,66,78,65,67,75,70,21
+CIMS260346,Madhav N,Civil,3,80,88,65,69,88,82,26
+CIMS260347,Sowmya Reddy,Artificial Intelligence,3,66,83,86,55,51,55,13
+CIMS260348,Rakesh Joshi,Data Science,3,46,55,85,62,47,95,19
+CIMS260349,Nisha Murthy,Computer Science and Engineering,3,49,91,94,82,63,60,27
+CIMS260350,Chetan S,Cyber Security,3,89,90,93,91,97,85,16
+CIMS260351,Aarav Shetty,Computer Science,4,18,45,19,32,42,48,17
+CIMS260352,Ananya Singh,Information Science,4,48,38,42,58,57,89,20
+CIMS260353,Rahul Khan,Electronics,4,64,72,70,58,58,68,27
+CIMS260354,Priya R,Electrical,4,62,80,58,78,82,89,12
+CIMS260355,Sneha Kumar,Mechanical,4,82,69,65,59,73,64,14
+CIMS260356,Arjun Verma,Civil,4,87,91,88,91,54,57,12
+CIMS260357,Meera Gupta,Artificial Intelligence,4,86,50,66,55,71,56,17
+CIMS260358,Kiran Acharya,Data Science,4,88,91,67,42,60,80,28
+CIMS260359,Divya Sharma,Computer Science and Engineering,4,48,90,83,71,50,63,30
+CIMS260360,Rohit Gowda,Cyber Security,4,95,99,88,95,92,99,20
+CIMS260361,Pooja Menon,Computer Science,5,25,32,39,48,40,82,20
+CIMS260362,Vikram Jain,Information Science,5,34,49,41,55,47,92,15
+CIMS260363,Neha N,Electronics,5,66,80,76,65,69,48,13
+CIMS260364,Aditya Reddy,Electrical,5,61,77,63,56,63,80,29
+CIMS260365,Kavya Joshi,Mechanical,5,56,72,66,55,75,72,12
+CIMS260366,Sanjay Murthy,Civil,5,86,58,77,93,83,60,14
+CIMS260367,Ishita S,Artificial Intelligence,5,92,66,66,74,75,81,26
+CIMS260368,Manoj Nair,Data Science,5,67,57,91,74,45,71,13
+CIMS260369,Aisha Patel,Computer Science and Engineering,5,83,63,43,69,70,78,30
+CIMS260370,Varun Naik,Cyber Security,5,91,93,96,99,94,60,16
+CIMS260371,Riya M,Computer Science,6,46,21,25,28,22,80,13
+CIMS260372,Nikhil Rao,Information Science,6,41,38,50,39,44,51,13
+CIMS260373,Swathi Hegde,Electronics,6,82,77,70,55,82,89,22
+CIMS260374,Harish Bhat,Electrical,6,79,66,64,81,60,75,18
+CIMS260375,Sahana Pai,Mechanical,6,55,79,73,66,67,51,12
+CIMS260376,Akash G,Civil,6,44,69,68,65,50,100,27
+CIMS260377,Deepa Iyer,Artificial Intelligence,6,73,55,63,53,59,48,22
+CIMS260378,Pranav Das,Data Science,6,44,69,80,65,88,56,28
+CIMS260379,Shreya Kulkarni,Computer Science and Engineering,6,64,75,72,83,78,93,26
+CIMS260380,Abhishek P,Cyber Security,6,98,96,93,96,90,73,15
+CIMS260381,Bhavana Shetty,Computer Science,7,29,33,39,23,31,74,16
+CIMS260382,Darshan Singh,Information Science,7,43,32,50,32,51,98,25
+CIMS260383,Keerthana Khan,Electronics,7,58,76,55,74,80,73,28
+CIMS260384,Mohan R,Electrical,7,65,76,74,77,68,70,13
+CIMS260385,Nandini Kumar,Mechanical,7,80,82,60,78,64,75,27
+CIMS260386,Tejas Verma,Civil,7,54,57,67,90,56,83,23
+CIMS260387,Lavanya Gupta,Artificial Intelligence,7,52,50,73,74,87,100,29
+CIMS260388,Suresh Acharya,Data Science,7,77,80,43,77,43,100,29
+CIMS260389,Apoorva Sharma,Computer Science and Engineering,7,85,50,65,66,51,55,27
+CIMS260390,Yash Gowda,Cyber Security,7,92,90,97,93,95,66,20
+CIMS260391,Rashmi Menon,Computer Science,8,44,27,39,28,19,64,21
+CIMS260392,Chandan Jain,Information Science,8,47,45,57,38,50,87,13
+CIMS260393,Aditi N,Electronics,8,62,74,69,68,62,100,29
+CIMS260394,Girish Reddy,Electrical,8,67,65,65,69,82,73,15
+CIMS260395,Tanvi Joshi,Mechanical,8,67,73,73,57,73,82,13
+CIMS260396,Madhav Murthy,Civil,8,87,60,84,77,67,61,27
+CIMS260397,Sowmya S,Artificial Intelligence,8,92,58,47,88,69,84,21
+CIMS260398,Rakesh Nair,Data Science,8,61,70,66,51,51,50,25
+CIMS260399,Nisha Patel,Computer Science and Engineering,8,65,75,80,85,88,86,26
+CIMS260400,Chetan Naik,Cyber Security,8,92,89,95,94,98,98,27
+CIMS260401,Aarav R,Computer Science,1,41,25,22,39,28,54,28
+CIMS260402,Ananya Kumar,Information Science,1,56,40,48,46,38,79,29
+CIMS260403,Rahul Verma,Electronics,1,62,72,77,79,67,77,26
+CIMS260404,Priya Gupta,Electrical,1,61,61,76,80,77,99,12
+CIMS260405,Sneha Acharya,Mechanical,1,71,61,80,63,58,48,26
+CIMS260406,Arjun Sharma,Civil,1,89,67,78,89,48,98,30
+CIMS260407,Meera Gowda,Artificial Intelligence,1,56,76,73,56,55,53,15
+CIMS260408,Kiran Menon,Data Science,1,56,71,89,54,71,89,28
+CIMS260409,Divya Jain,Computer Science and Engineering,1,70,89,60,61,65,63,24
+CIMS260410,Rohit N,Cyber Security,1,88,97,97,91,94,82,28
+CIMS260411,Pooja Reddy,Computer Science,2,39,37,34,23,40,79,13
+CIMS260412,Vikram Joshi,Information Science,2,32,50,53,56,55,100,30
+CIMS260413,Neha Murthy,Electronics,2,62,58,61,71,68,68,30
+CIMS260414,Aditya S,Electrical,2,80,80,68,73,73,80,15
+CIMS260415,Kavya Nair,Mechanical,2,76,62,56,62,73,74,20
+CIMS260416,Sanjay Patel,Civil,2,56,82,60,42,93,84,21
+CIMS260417,Ishita Naik,Artificial Intelligence,2,67,45,80,69,52,70,16
+CIMS260418,Manoj M,Data Science,2,91,74,48,81,44,63,16
+CIMS260419,Aisha Rao,Computer Science and Engineering,2,51,88,57,42,72,60,25
+CIMS260420,Varun Hegde,Cyber Security,2,95,99,97,92,95,68,14
+CIMS260421,Riya Bhat,Computer Science,3,34,45,19,35,26,76,29
+CIMS260422,Nikhil Pai,Information Science,3,50,50,35,39,51,55,12
+CIMS260423,Swathi G,Electronics,3,65,82,63,56,80,66,28
+CIMS260424,Harish Iyer,Electrical,3,72,66,66,82,79,76,12
+CIMS260425,Sahana Das,Mechanical,3,57,73,60,81,78,79,29
+CIMS260426,Akash Kulkarni,Civil,3,50,51,78,90,50,93,16
+CIMS260427,Deepa P,Artificial Intelligence,3,55,52,48,46,49,85,21
+CIMS260428,Pranav Shetty,Data Science,3,66,55,73,79,49,66,29
+CIMS260429,Shreya Singh,Computer Science and Engineering,3,62,52,45,57,44,79,14
+CIMS260430,Abhishek Khan,Cyber Security,3,92,96,93,99,88,74,12
+CIMS260431,Bhavana R,Computer Science,4,42,45,38,28,30,74,22
+CIMS260432,Darshan Kumar,Information Science,4,49,51,44,48,48,83,22
+CIMS260433,Keerthana Verma,Electronics,4,65,74,56,73,68,52,14
+CIMS260434,Mohan Gupta,Electrical,4,57,73,58,77,71,56,24
+CIMS260435,Nandini Acharya,Mechanical,4,74,71,60,55,65,53,28
+CIMS260436,Tejas Sharma,Civil,4,63,55,49,70,47,84,19
+CIMS260437,Lavanya Gowda,Artificial Intelligence,4,66,77,90,54,46,85,16
+CIMS260438,Suresh Menon,Data Science,4,90,87,42,56,77,51,22
+CIMS260439,Apoorva Jain,Computer Science and Engineering,4,43,46,91,70,80,78,21
+CIMS260440,Yash N,Cyber Security,4,91,91,96,88,89,97,20
+CIMS260441,Rashmi Reddy,Computer Science,5,35,37,24,22,32,56,23
+CIMS260442,Chandan Joshi,Information Science,5,55,47,54,43,36,88,24
+CIMS260443,Aditi Murthy,Electronics,5,81,56,64,56,73,48,17
+CIMS260444,Girish S,Electrical,5,68,68,76,80,74,75,26
+CIMS260445,Tanvi Nair,Mechanical,5,69,59,59,74,59,94,17
+CIMS260446,Madhav Patel,Civil,5,93,47,51,63,80,54,19
+CIMS260447,Sowmya Naik,Artificial Intelligence,5,82,50,93,46,78,71,13
+CIMS260448,Rakesh M,Data Science,5,49,74,72,85,52,59,27
+CIMS260449,Nisha Rao,Computer Science and Engineering,5,55,90,70,80,79,93,26
+CIMS260450,Chetan Hegde,Cyber Security,5,91,90,89,90,90,59,16
+CIMS260451,Aarav Gupta,Computer Science,6,23,42,22,20,47,59,14
+CIMS260452,Ananya Acharya,Information Science,6,42,57,51,41,54,98,24
+CIMS260453,Rahul Sharma,Electronics,6,67,69,81,78,66,92,16
+CIMS260454,Priya Gowda,Electrical,6,80,65,60,68,74,57,16
+CIMS260455,Sneha Menon,Mechanical,6,58,73,61,55,55,90,16
+CIMS260456,Arjun Jain,Civil,6,58,47,70,89,90,96,16
+CIMS260457,Meera N,Artificial Intelligence,6,73,79,51,55,53,83,23
+CIMS260458,Kiran Reddy,Data Science,6,93,77,81,44,62,99,30
+CIMS260459,Divya Joshi,Computer Science and Engineering,6,86,71,72,59,44,88,17
+CIMS260460,Rohit Murthy,Cyber Security,6,94,88,96,93,94,49,29
+CIMS260461,Pooja S,Computer Science,7,48,21,26,32,34,99,23
+CIMS260462,Vikram Nair,Information Science,7,38,55,55,35,48,86,12
+CIMS260463,Neha Patel,Electronics,7,58,58,81,76,74,84,18
+CIMS260464,Aditya Naik,Electrical,7,69,62,58,80,76,91,23
+CIMS260465,Kavya M,Mechanical,7,60,56,80,79,68,51,15
+CIMS260466,Sanjay Rao,Civil,7,82,66,56,59,87,84,23
+CIMS260467,Ishita Hegde,Artificial Intelligence,7,69,47,85,42,74,61,27
+CIMS260468,Manoj Bhat,Data Science,7,72,78,86,57,84,82,14
+CIMS260469,Aisha Pai,Computer Science and Engineering,7,46,52,62,43,56,96,25
+CIMS260470,Varun G,Cyber Security,7,92,93,97,91,96,49,23
+CIMS260471,Riya Iyer,Computer Science,8,46,25,33,19,29,68,18
+CIMS260472,Nikhil Das,Information Science,8,51,38,34,44,55,52,29
+CIMS260473,Swathi Kulkarni,Electronics,8,82,73,76,61,66,63,23
+CIMS260474,Harish P,Electrical,8,77,73,58,79,68,70,21
+CIMS260475,Sahana Shetty,Mechanical,8,58,81,81,76,79,58,14
+CIMS260476,Akash Singh,Civil,8,67,82,70,83,74,74,17
+CIMS260477,Deepa Khan,Artificial Intelligence,8,48,48,90,66,87,58,16
+CIMS260478,Pranav R,Data Science,8,75,81,57,47,82,98,17
+CIMS260479,Shreya Kumar,Computer Science and Engineering,8,87,59,43,83,71,98,27
+CIMS260480,Abhishek Verma,Cyber Security,8,89,96,88,95,98,84,12
+CIMS260481,Bhavana Gupta,Computer Science,1,42,48,37,37,37,68,23
+CIMS260482,Darshan Acharya,Information Science,1,57,43,56,45,48,67,26
+CIMS260483,Keerthana Sharma,Electronics,1,60,73,67,76,59,54,25
+CIMS260484,Mohan Gowda,Electrical,1,79,56,57,64,67,85,30
+CIMS260485,Nandini Menon,Mechanical,1,77,68,55,75,63,50,22
+CIMS260486,Tejas Jain,Civil,1,64,62,60,50,46,76,25
+CIMS260487,Lavanya N,Artificial Intelligence,1,82,83,42,53,58,65,25
+CIMS260488,Suresh Reddy,Data Science,1,68,92,82,45,74,57,15
+CIMS260489,Apoorva Joshi,Computer Science and Engineering,1,94,89,57,94,63,78,21
+CIMS260490,Yash Murthy,Cyber Security,1,92,90,96,99,98,53,14
+CIMS260491,Rashmi S,Computer Science,2,45,29,30,29,20,49,29
+CIMS260492,Chandan Nair,Information Science,2,46,54,57,57,44,51,28
+CIMS260493,Aditi Patel,Electronics,2,67,77,56,64,67,50,29
+CIMS260494,Girish Naik,Electrical,2,60,71,59,74,71,82,26
+CIMS260495,Tanvi M,Mechanical,2,77,71,82,63,58,52,19
+CIMS260496,Madhav Rao,Civil,2,78,80,77,75,57,83,23
+CIMS260497,Sowmya Hegde,Artificial Intelligence,2,64,81,62,70,60,63,25
+CIMS260498,Rakesh Bhat,Data Science,2,66,65,86,90,65,64,29
+CIMS260499,Nisha Pai,Computer Science and Engineering,2,84,49,47,84,68,74,17
+CIMS260500,Chetan G,Cyber Security,2,88,95,99,88,94,67,29
+CIMS260501,Aarav Gowda,Computer Science,3,30,26,21,20,19,51,15
+CIMS260502,Ananya Menon,Information Science,3,37,32,48,55,53,67,23
+CIMS260503,Rahul Jain,Electronics,3,76,56,81,57,59,92,30
+CIMS260504,Priya N,Electrical,3,61,70,61,79,79,56,13
+CIMS260505,Sneha Reddy,Mechanical,3,62,59,76,57,76,73,16
+CIMS260506,Arjun Joshi,Civil,3,54,86,65,75,77,51,13
+CIMS260507,Meera Murthy,Artificial Intelligence,3,46,48,46,58,58,63,20
+CIMS260508,Kiran S,Data Science,3,55,48,71,60,80,69,25
+CIMS260509,Divya Nair,Computer Science and Engineering,3,89,55,67,81,91,74,25
+CIMS260510,Rohit Patel,Cyber Security,3,89,94,95,91,90,64,18
+CIMS260511,Pooja Naik,Computer Science,4,20,35,30,30,21,91,28
+CIMS260512,Vikram M,Information Science,4,34,35,32,34,33,50,29
+CIMS260513,Neha Rao,Electronics,4,76,59,57,81,59,77,30
+CIMS260514,Aditya Hegde,Electrical,4,74,65,58,60,57,97,18
+CIMS260515,Kavya Bhat,Mechanical,4,57,69,71,63,61,75,18
+CIMS260516,Sanjay Pai,Civil,4,50,43,46,61,47,93,15
+CIMS260517,Ishita G,Artificial Intelligence,4,84,92,82,47,81,78,12
+CIMS260518,Manoj Iyer,Data Science,4,81,66,62,58,90,71,22
+CIMS260519,Aisha Das,Computer Science and Engineering,4,81,79,81,46,87,74,20
+CIMS260520,Varun Kulkarni,Cyber Security,4,95,90,88,99,97,97,24
+CIMS260521,Riya P,Computer Science,5,41,18,22,24,46,68,21
+CIMS260522,Nikhil Shetty,Information Science,5,36,49,53,50,39,64,14
+CIMS260523,Swathi Singh,Electronics,5,67,63,80,79,61,61,16
+CIMS260524,Harish Khan,Electrical,5,67,66,61,76,58,61,27
+CIMS260525,Sahana R,Mechanical,5,81,55,71,75,57,75,28
+CIMS260526,Akash Kumar,Civil,5,84,56,49,76,62,69,22
+CIMS260527,Deepa Verma,Artificial Intelligence,5,72,71,90,66,91,60,13
+CIMS260528,Pranav Gupta,Data Science,5,59,46,53,79,54,71,26
+CIMS260529,Shreya Acharya,Computer Science and Engineering,5,70,70,66,44,65,76,23
+CIMS260530,Abhishek Sharma,Cyber Security,5,95,97,88,93,95,86,19
+CIMS260531,Bhavana Gowda,Computer Science,6,38,26,39,20,36,82,12
+CIMS260532,Darshan Menon,Information Science,6,45,44,57,55,45,53,19
+CIMS260533,Keerthana Jain,Electronics,6,72,57,79,67,58,90,21
+CIMS260534,Mohan N,Electrical,6,75,60,55,75,79,95,30
+CIMS260535,Nandini Reddy,Mechanical,6,63,69,74,64,80,84,21
+CIMS260536,Tejas Joshi,Civil,6,44,45,84,58,57,52,25
+CIMS260537,Lavanya Murthy,Artificial Intelligence,6,87,85,56,70,67,61,30
+CIMS260538,Suresh S,Data Science,6,91,85,72,66,61,68,18
+CIMS260539,Apoorva Nair,Computer Science and Engineering,6,62,81,70,69,88,63,30
+CIMS260540,Yash Patel,Cyber Security,6,91,92,95,95,98,89,27
+CIMS260541,Rashmi Naik,Computer Science,7,34,48,33,44,44,49,15
+CIMS260542,Chandan M,Information Science,7,45,42,35,37,34,49,27
+CIMS260543,Aditi Rao,Electronics,7,80,81,58,77,63,81,20
+CIMS260544,Girish Hegde,Electrical,7,59,68,69,76,76,82,17
+CIMS260545,Tanvi Bhat,Mechanical,7,75,67,60,72,59,72,15
+CIMS260546,Madhav Pai,Civil,7,52,90,47,67,53,89,23
+CIMS260547,Sowmya G,Artificial Intelligence,7,77,45,42,53,64,94,28
+CIMS260548,Rakesh Iyer,Data Science,7,48,66,59,88,42,78,21
+CIMS260549,Nisha Das,Computer Science and Engineering,7,59,47,66,79,78,48,12
+CIMS260550,Chetan Kulkarni,Cyber Security,7,90,93,89,99,93,70,26
+CIMS260551,Aarav N,Computer Science,8,35,38,18,44,43,69,15
+CIMS260552,Ananya Reddy,Information Science,8,42,52,55,43,54,65,18
+CIMS260553,Rahul Joshi,Electronics,8,82,76,63,57,78,92,13
+CIMS260554,Priya Murthy,Electrical,8,72,61,69,72,65,62,28
+CIMS260555,Sneha S,Mechanical,8,80,71,70,71,63,92,29
+CIMS260556,Arjun Nair,Civil,8,61,53,65,75,55,51,12
+CIMS260557,Meera Patel,Artificial Intelligence,8,42,63,71,62,70,93,28
+CIMS260558,Kiran Naik,Data Science,8,66,50,71,43,56,74,13
+CIMS260559,Divya M,Computer Science and Engineering,8,63,51,68,74,50,73,30
+CIMS260560,Rohit Rao,Cyber Security,8,94,98,97,93,91,65,26
+CIMS260561,Pooja Hegde,Computer Science,1,31,29,29,23,23,98,26
+CIMS260562,Vikram Bhat,Information Science,1,42,52,42,33,47,91,19
+CIMS260563,Neha Pai,Electronics,1,58,72,78,81,79,68,26
+CIMS260564,Aditya G,Electrical,1,76,56,80,80,74,68,15
+CIMS260565,Kavya Iyer,Mechanical,1,76,72,58,73,71,81,24
+CIMS260566,Sanjay Das,Civil,1,64,60,91,53,69,70,14
+CIMS260567,Ishita Kulkarni,Artificial Intelligence,1,45,58,80,78,48,62,29
+CIMS260568,Manoj P,Data Science,1,47,84,46,44,47,92,13
+CIMS260569,Aisha Shetty,Computer Science and Engineering,1,51,85,78,64,51,82,27
+CIMS260570,Varun Singh,Cyber Security,1,96,90,96,92,89,75,15
+CIMS260571,Riya Khan,Computer Science,2,26,47,29,26,30,63,14
+CIMS260572,Nikhil R,Information Science,2,50,42,40,50,36,54,25
+CIMS260573,Swathi Kumar,Electronics,2,81,64,62,57,74,66,19
+CIMS260574,Harish Verma,Electrical,2,68,68,62,62,65,58,21
+CIMS260575,Sahana Gupta,Mechanical,2,68,73,55,61,67,59,13
+CIMS260576,Akash Acharya,Civil,2,54,44,81,92,55,61,12
+CIMS260577,Deepa Sharma,Artificial Intelligence,2,50,45,84,94,43,100,17
+CIMS260578,Pranav Gowda,Data Science,2,43,91,67,68,49,57,20
+CIMS260579,Shreya Menon,Computer Science and Engineering,2,86,89,85,89,64,68,13
+CIMS260580,Abhishek Jain,Cyber Security,2,95,98,89,99,97,73,24
+CIMS260581,Bhavana N,Computer Science,3,46,48,42,31,40,89,15
+CIMS260582,Darshan Reddy,Information Science,3,41,49,42,53,42,82,17
+CIMS260583,Keerthana Joshi,Electronics,3,76,67,58,74,74,92,19
+CIMS260584,Mohan Murthy,Electrical,3,69,75,68,72,67,92,30
+CIMS260585,Nandini S,Mechanical,3,82,56,71,70,62,85,18
+CIMS260586,Tejas Nair,Civil,3,88,93,88,63,53,51,13
+CIMS260587,Lavanya Patel,Artificial Intelligence,3,78,67,92,58,61,78,25
+CIMS260588,Suresh Naik,Data Science,3,63,60,48,66,42,51,18
+CIMS260589,Apoorva M,Computer Science and Engineering,3,83,88,64,73,93,73,23
+CIMS260590,Yash Rao,Cyber Security,3,91,92,94,90,93,92,27
+CIMS260591,Rashmi Hegde,Computer Science,4,48,29,19,33,41,77,16
+CIMS260592,Chandan Bhat,Information Science,4,47,32,37,49,49,69,14
+CIMS260593,Aditi Pai,Electronics,4,80,65,60,64,63,98,18
+CIMS260594,Girish G,Electrical,4,75,73,58,64,69,53,16
+CIMS260595,Tanvi Iyer,Mechanical,4,57,67,66,77,62,66,22
+CIMS260596,Madhav Das,Civil,4,68,59,90,65,62,56,22
+CIMS260597,Sowmya Kulkarni,Artificial Intelligence,4,54,45,78,54,49,56,17
+CIMS260598,Rakesh P,Data Science,4,42,86,78,88,72,64,20
+CIMS260599,Nisha Shetty,Computer Science and Engineering,4,71,59,73,60,63,87,22
+CIMS260600,Chetan Singh,Cyber Security,4,91,93,96,96,95,68,26
+CIMS260601,Aarav Murthy,Computer Science,5,22,22,32,27,22,70,13
+CIMS260602,Ananya S,Information Science,5,42,54,32,45,43,99,21
+CIMS260603,Rahul Nair,Electronics,5,60,64,75,56,70,84,20
+CIMS260604,Priya Patel,Electrical,5,74,66,82,67,81,56,17
+CIMS260605,Sneha Naik,Mechanical,5,82,63,62,62,82,75,15
+CIMS260606,Arjun M,Civil,5,60,89,70,51,49,60,21
+CIMS260607,Meera Rao,Artificial Intelligence,5,58,45,72,71,77,69,15
+CIMS260608,Kiran Hegde,Data Science,5,53,62,53,84,90,55,22
+CIMS260609,Divya Bhat,Computer Science and Engineering,5,93,47,54,93,74,94,17
+CIMS260610,Rohit Pai,Cyber Security,5,97,89,95,98,95,70,12
+CIMS260611,Pooja G,Computer Science,6,44,44,38,18,36,78,24
+CIMS260612,Vikram Iyer,Information Science,6,45,41,52,58,41,54,14
+CIMS260613,Neha Das,Electronics,6,76,81,79,73,61,73,23
+CIMS260614,Aditya Kulkarni,Electrical,6,72,57,72,65,61,83,28
+CIMS260615,Kavya P,Mechanical,6,75,61,64,81,79,65,19
+CIMS260616,Sanjay Shetty,Civil,6,78,63,84,84,51,67,22
+CIMS260617,Ishita Singh,Artificial Intelligence,6,88,64,49,85,61,98,12
+CIMS260618,Manoj Khan,Data Science,6,86,65,78,88,93,88,23
+CIMS260619,Aisha R,Computer Science and Engineering,6,62,49,66,71,62,76,26
+CIMS260620,Varun Kumar,Cyber Security,6,89,99,99,96,97,93,14
+CIMS260621,Riya Verma,Computer Science,7,47,20,36,45,20,100,29
+CIMS260622,Nikhil Gupta,Information Science,7,39,56,55,42,40,89,17
+CIMS260623,Swathi Acharya,Electronics,7,68,78,64,58,76,89,26
+CIMS260624,Harish Sharma,Electrical,7,68,81,63,80,69,75,22
+CIMS260625,Sahana Gowda,Mechanical,7,64,58,70,62,63,66,18
+CIMS260626,Akash Menon,Civil,7,82,73,54,69,68,73,18
+CIMS260627,Deepa Jain,Artificial Intelligence,7,51,77,80,80,68,64,17
+CIMS260628,Pranav N,Data Science,7,85,81,48,92,89,86,13
+CIMS260629,Shreya Reddy,Computer Science and Engineering,7,83,69,44,56,53,92,17
+CIMS260630,Abhishek Joshi,Cyber Security,7,89,95,90,91,91,86,25
+CIMS260631,Bhavana Murthy,Computer Science,8,44,38,22,33,47,61,15
+CIMS260632,Darshan S,Information Science,8,35,35,56,56,34,50,26
+CIMS260633,Keerthana Nair,Electronics,8,63,65,79,65,68,95,24
+CIMS260634,Mohan Patel,Electrical,8,55,77,69,82,59,66,29
+CIMS260635,Nandini Naik,Mechanical,8,76,58,59,82,73,75,17
+CIMS260636,Tejas M,Civil,8,85,85,76,61,71,81,18
+CIMS260637,Lavanya Rao,Artificial Intelligence,8,71,54,44,83,79,53,20
+CIMS260638,Suresh Hegde,Data Science,8,57,90,48,87,76,96,23
+CIMS260639,Apoorva Bhat,Computer Science and Engineering,8,74,50,62,87,83,100,26
+CIMS260640,Yash Pai,Cyber Security,8,89,97,94,99,98,78,28
+CIMS260641,Rashmi G,Computer Science,1,21,24,38,47,47,71,22
+CIMS260642,Chandan Iyer,Information Science,1,52,41,53,34,58,98,24
+CIMS260643,Aditi Das,Electronics,1,77,68,60,67,61,66,25
+CIMS260644,Girish Kulkarni,Electrical,1,62,66,69,73,66,89,30
+CIMS260645,Tanvi P,Mechanical,1,56,80,62,59,67,85,28
+CIMS260646,Madhav Shetty,Civil,1,47,62,58,58,80,78,12
+CIMS260647,Sowmya Singh,Artificial Intelligence,1,94,80,78,64,92,64,20
+CIMS260648,Rakesh Khan,Data Science,1,59,92,56,92,46,97,20
+CIMS260649,Nisha R,Computer Science and Engineering,1,57,87,78,56,67,53,24
+CIMS260650,Chetan Kumar,Cyber Security,1,95,90,90,94,92,90,17
+CIMS260651,Aarav Patel,Computer Science,2,48,18,48,18,29,55,26
+CIMS260652,Ananya Naik,Information Science,2,50,56,53,42,48,84,13
+CIMS260653,Rahul M,Electronics,2,76,64,70,75,65,91,19
+CIMS260654,Priya Rao,Electrical,2,62,82,59,82,68,56,12
+CIMS260655,Sneha Hegde,Mechanical,2,80,59,75,66,69,90,14
+CIMS260656,Arjun Bhat,Civil,2,70,86,78,71,69,72,30
+CIMS260657,Meera Pai,Artificial Intelligence,2,76,46,48,69,59,69,26
+CIMS260658,Kiran G,Data Science,2,92,73,82,74,63,52,28
+CIMS260659,Divya Iyer,Computer Science and Engineering,2,45,54,65,86,90,56,20
+CIMS260660,Rohit Das,Cyber Security,2,91,92,93,90,97,81,18
+CIMS260661,Pooja Kulkarni,Computer Science,3,19,48,22,36,40,86,15
+CIMS260662,Vikram P,Information Science,3,45,42,36,38,50,69,30
+CIMS260663,Neha Shetty,Electronics,3,60,59,70,67,60,97,19
+CIMS260664,Aditya Singh,Electrical,3,73,81,60,80,56,82,22
+CIMS260665,Kavya Khan,Mechanical,3,57,64,71,63,77,73,26
+CIMS260666,Sanjay R,Civil,3,85,50,45,60,61,85,15
+CIMS260667,Ishita Kumar,Artificial Intelligence,3,57,63,58,71,75,60,13
+CIMS260668,Manoj Verma,Data Science,3,94,70,58,76,73,82,14
+CIMS260669,Aisha Gupta,Computer Science and Engineering,3,76,85,55,81,54,50,22
+CIMS260670,Varun Acharya,Cyber Security,3,95,94,95,94,97,63,29
+CIMS260671,Riya Sharma,Computer Science,4,46,33,18,22,40,61,29
+CIMS260672,Nikhil Gowda,Information Science,4,50,36,57,46,41,83,24
+CIMS260673,Swathi Menon,Electronics,4,64,57,75,80,77,100,13
+CIMS260674,Harish Jain,Electrical,4,67,77,79,62,66,72,28
+CIMS260675,Sahana N,Mechanical,4,75,62,58,77,67,97,15
+CIMS260676,Akash Reddy,Civil,4,80,66,86,46,75,98,18
+CIMS260677,Deepa Joshi,Artificial Intelligence,4,90,67,71,74,71,60,19
+CIMS260678,Pranav Murthy,Data Science,4,56,52,64,61,45,50,13
+CIMS260679,Shreya S,Computer Science and Engineering,4,68,71,87,74,78,74,29
+CIMS260680,Abhishek Nair,Cyber Security,4,99,88,98,95,88,96,27
+CIMS260681,Bhavana Patel,Computer Science,5,47,20,47,22,41,51,12
+CIMS260682,Darshan Naik,Information Science,5,53,46,33,37,47,100,25
+CIMS260683,Keerthana M,Electronics,5,55,58,76,60,68,81,30
+CIMS260684,Mohan Rao,Electrical,5,71,76,60,81,68,82,19
+CIMS260685,Nandini Hegde,Mechanical,5,70,57,72,70,73,88,23
+CIMS260686,Tejas Bhat,Civil,5,78,87,83,61,44,53,16
+CIMS260687,Lavanya Pai,Artificial Intelligence,5,94,76,62,72,62,77,12
+CIMS260688,Suresh G,Data Science,5,83,89,50,65,55,68,24
+CIMS260689,Apoorva Iyer,Computer Science and Engineering,5,75,85,85,75,43,67,19
+CIMS260690,Yash Das,Cyber Security,5,89,99,89,94,90,49,12
+CIMS260691,Rashmi Kulkarni,Computer Science,6,33,34,34,19,26,80,18
+CIMS260692,Chandan P,Information Science,6,54,52,34,50,40,92,13
+CIMS260693,Aditi Shetty,Electronics,6,72,63,80,74,70,61,16
+CIMS260694,Girish Singh,Electrical,6,72,69,63,59,61,61,28
+CIMS260695,Tanvi Khan,Mechanical,6,62,68,67,75,77,63,25
+CIMS260696,Madhav R,Civil,6,85,43,61,86,62,72,24
+CIMS260697,Sowmya Kumar,Artificial Intelligence,6,84,78,84,74,67,57,28
+CIMS260698,Rakesh Verma,Data Science,6,53,58,54,89,62,92,22
+CIMS260699,Nisha Gupta,Computer Science and Engineering,6,66,74,43,55,50,50,29
+CIMS260700,Chetan Acharya,Cyber Security,6,93,88,89,89,90,68,17
+CIMS260701,Aarav Rao,Computer Science,7,40,37,36,26,41,73,23
+CIMS260702,Ananya Hegde,Information Science,7,43,45,52,35,55,50,17
+CIMS260703,Rahul Bhat,Electronics,7,60,63,69,57,63,89,25
+CIMS260704,Priya Pai,Electrical,7,70,71,77,68,78,59,18
+CIMS260705,Sneha G,Mechanical,7,73,77,77,58,61,93,29
+CIMS260706,Arjun Iyer,Civil,7,63,75,50,70,42,59,18
+CIMS260707,Meera Das,Artificial Intelligence,7,76,71,92,70,47,60,20
+CIMS260708,Kiran Kulkarni,Data Science,7,72,54,74,64,82,76,27
+CIMS260709,Divya P,Computer Science and Engineering,7,65,89,48,72,85,72,19
+CIMS260710,Rohit Shetty,Cyber Security,7,99,96,93,93,90,50,13
+CIMS260711,Pooja Singh,Computer Science,8,24,41,47,31,27,78,17
+CIMS260712,Vikram Khan,Information Science,8,44,39,35,37,57,86,27
+CIMS260713,Neha R,Electronics,8,73,77,75,82,73,68,23
+CIMS260714,Aditya Kumar,Electrical,8,68,59,61,69,79,59,25
+CIMS260715,Kavya Verma,Mechanical,8,66,79,79,79,56,98,22
+CIMS260716,Sanjay Gupta,Civil,8,84,62,74,78,94,59,12
+CIMS260717,Ishita Acharya,Artificial Intelligence,8,56,75,60,54,57,55,25
+CIMS260718,Manoj Sharma,Data Science,8,79,53,88,69,77,66,27
+CIMS260719,Aisha Gowda,Computer Science and Engineering,8,47,48,43,93,86,85,22
+CIMS260720,Varun Menon,Cyber Security,8,91,97,94,92,91,60,16
+CIMS260721,Riya Jain,Computer Science,1,18,19,42,31,30,50,29
+CIMS260722,Nikhil N,Information Science,1,32,56,44,48,35,98,12
+CIMS260723,Swathi Reddy,Electronics,1,71,58,58,71,71,70,14
+CIMS260724,Harish Joshi,Electrical,1,68,63,59,59,57,88,19
+CIMS260725,Sahana Murthy,Mechanical,1,77,77,61,77,64,52,15
+CIMS260726,Akash S,Civil,1,63,71,62,70,85,51,30
+CIMS260727,Deepa Nair,Artificial Intelligence,1,49,49,79,60,73,99,21
+CIMS260728,Pranav Patel,Data Science,1,42,86,56,49,42,84,19
+CIMS260729,Shreya Naik,Computer Science and Engineering,1,61,87,92,74,89,90,17
+CIMS260730,Abhishek M,Cyber Security,1,88,91,96,89,88,90,13
+CIMS260731,Bhavana Rao,Computer Science,2,31,42,35,40,25,91,13
+CIMS260732,Darshan Hegde,Information Science,2,37,51,39,56,34,88,29
+CIMS260733,Keerthana Bhat,Electronics,2,58,71,82,56,73,70,17
+CIMS260734,Mohan Pai,Electrical,2,69,63,70,62,73,92,13
+CIMS260735,Nandini G,Mechanical,2,74,80,71,73,72,91,20
+CIMS260736,Tejas Iyer,Civil,2,87,62,79,80,84,58,28
+CIMS260737,Lavanya Das,Artificial Intelligence,2,89,49,59,45,44,57,14
+CIMS260738,Suresh Kulkarni,Data Science,2,84,94,81,90,80,60,30
+CIMS260739,Apoorva P,Computer Science and Engineering,2,85,82,67,56,92,90,29
+CIMS260740,Yash Shetty,Cyber Security,2,95,99,92,92,99,81,13
+CIMS260741,Rashmi Singh,Computer Science,3,41,41,27,34,23,49,29
+CIMS260742,Chandan Khan,Information Science,3,40,47,48,43,49,93,12
+CIMS260743,Aditi R,Electronics,3,65,69,64,72,80,88,24
+CIMS260744,Girish Kumar,Electrical,3,58,68,73,81,61,66,26
+CIMS260745,Tanvi Verma,Mechanical,3,74,71,68,82,56,89,25
+CIMS260746,Madhav Gupta,Civil,3,48,54,93,60,84,90,19
+CIMS260747,Sowmya Acharya,Artificial Intelligence,3,84,82,49,53,59,79,17
+CIMS260748,Rakesh Sharma,Data Science,3,64,45,70,81,94,97,16
+CIMS260749,Nisha Gowda,Computer Science and Engineering,3,89,59,83,92,75,60,17
+CIMS260750,Chetan Menon,Cyber Security,3,95,98,94,90,92,66,26
+CIMS260751,Aarav Pai,Computer Science,4,20,37,23,26,27,57,14
+CIMS260752,Ananya G,Information Science,4,41,41,56,48,32,60,14
+CIMS260753,Rahul Iyer,Electronics,4,81,68,74,71,56,98,12
+CIMS260754,Priya Das,Electrical,4,58,63,70,67,80,56,22
+CIMS260755,Sneha Kulkarni,Mechanical,4,62,67,72,71,57,74,13
+CIMS260756,Arjun P,Civil,4,67,79,67,81,76,77,28
+CIMS260757,Meera Shetty,Artificial Intelligence,4,79,92,81,72,52,73,15
+CIMS260758,Kiran Singh,Data Science,4,45,73,71,81,87,77,30
+CIMS260759,Divya Khan,Computer Science and Engineering,4,48,80,82,44,63,90,23
+CIMS260760,Rohit R,Cyber Security,4,90,95,94,90,93,54,30
+CIMS260761,Pooja Kumar,Computer Science,5,28,25,37,19,21,66,23
+CIMS260762,Vikram Verma,Information Science,5,36,45,43,35,56,68,18
+CIMS260763,Neha Gupta,Electronics,5,71,81,67,80,70,54,28
+CIMS260764,Aditya Acharya,Electrical,5,73,63,71,80,62,58,23
+CIMS260765,Kavya Sharma,Mechanical,5,60,82,61,67,74,51,18
+CIMS260766,Sanjay Gowda,Civil,5,79,61,80,53,73,58,24
+CIMS260767,Ishita Menon,Artificial Intelligence,5,92,84,82,90,60,79,19
+CIMS260768,Manoj Jain,Data Science,5,51,85,52,73,69,91,25
+CIMS260769,Aisha N,Computer Science and Engineering,5,46,79,68,75,44,92,17
+CIMS260770,Varun Reddy,Cyber Security,5,97,95,98,90,94,78,27
+CIMS260771,Riya Joshi,Computer Science,6,18,26,32,40,40,58,24
+CIMS260772,Nikhil Murthy,Information Science,6,33,56,54,38,53,61,16
+CIMS260773,Swathi S,Electronics,6,81,65,72,73,59,98,20
+CIMS260774,Harish Nair,Electrical,6,64,55,71,71,67,73,15
+CIMS260775,Sahana Patel,Mechanical,6,61,74,63,61,76,91,27
+CIMS260776,Akash Naik,Civil,6,48,74,71,58,46,83,18
+CIMS260777,Deepa M,Artificial Intelligence,6,64,43,78,54,91,73,27
+CIMS260778,Pranav Rao,Data Science,6,77,91,50,75,94,52,20
+CIMS260779,Shreya Hegde,Computer Science and Engineering,6,55,42,84,92,86,100,14
+CIMS260780,Abhishek Bhat,Cyber Security,6,94,88,94,92,93,51,22
+CIMS260781,Bhavana Pai,Computer Science,7,32,44,26,44,41,85,19
+CIMS260782,Darshan G,Information Science,7,35,36,38,36,54,78,24
+CIMS260783,Keerthana Iyer,Electronics,7,74,57,64,65,73,62,15
+CIMS260784,Mohan Das,Electrical,7,73,80,74,67,66,61,18
+CIMS260785,Nandini Kulkarni,Mechanical,7,77,81,76,82,64,66,17
+CIMS260786,Tejas P,Civil,7,62,69,50,58,48,78,19
+CIMS260787,Lavanya Shetty,Artificial Intelligence,7,90,58,65,85,53,84,29
+CIMS260788,Suresh Singh,Data Science,7,70,77,68,63,92,61,24
+CIMS260789,Apoorva Khan,Computer Science and Engineering,7,66,68,53,60,87,79,29
+CIMS260790,Yash R,Cyber Security,7,88,92,99,96,91,77,16
+CIMS260791,Rashmi Kumar,Computer Science,8,20,41,33,21,45,96,16
+CIMS260792,Chandan Verma,Information Science,8,56,37,40,53,52,69,15
+CIMS260793,Aditi Gupta,Electronics,8,79,72,55,56,77,61,19
+CIMS260794,Girish Acharya,Electrical,8,66,55,58,65,71,58,17
+CIMS260795,Tanvi Sharma,Mechanical,8,63,67,69,68,64,81,29
+CIMS260796,Madhav Gowda,Civil,8,89,65,70,60,88,77,12
+CIMS260797,Sowmya Menon,Artificial Intelligence,8,44,49,83,61,72,62,23
+CIMS260798,Rakesh Jain,Data Science,8,63,74,84,83,55,53,22
+CIMS260799,Nisha N,Computer Science and Engineering,8,50,86,59,84,62,53,21
+CIMS260800,Chetan Reddy,Cyber Security,8,91,91,88,94,91,56,12
+CIMS260801,Aarav Das,Computer Science,1,27,20,41,39,42,67,14
+CIMS260802,Ananya Kulkarni,Information Science,1,43,57,57,56,57,56,19
+CIMS260803,Rahul P,Electronics,1,74,71,67,81,81,72,13
+CIMS260804,Priya Shetty,Electrical,1,57,56,68,75,80,62,16
+CIMS260805,Sneha Singh,Mechanical,1,65,60,77,79,64,61,25
+CIMS260806,Arjun Khan,Civil,1,56,75,66,72,54,68,24
+CIMS260807,Meera R,Artificial Intelligence,1,93,71,68,64,63,83,21
+CIMS260808,Kiran Kumar,Data Science,1,74,62,66,91,58,86,17
+CIMS260809,Divya Verma,Computer Science and Engineering,1,72,69,84,68,73,66,22
+CIMS260810,Rohit Gupta,Cyber Security,1,95,90,98,95,92,85,27
+CIMS260811,Pooja Acharya,Computer Science,2,20,27,25,26,29,52,28
+CIMS260812,Vikram Sharma,Information Science,2,40,34,55,50,46,59,12
+CIMS260813,Neha Gowda,Electronics,2,75,75,56,79,81,54,19
+CIMS260814,Aditya Menon,Electrical,2,78,64,81,76,67,63,30
+CIMS260815,Kavya Jain,Mechanical,2,70,71,71,64,77,86,26
+CIMS260816,Sanjay N,Civil,2,46,83,60,61,68,78,21
+CIMS260817,Ishita Reddy,Artificial Intelligence,2,71,42,85,94,52,57,24
+CIMS260818,Manoj Joshi,Data Science,2,60,79,49,90,85,89,29
+CIMS260819,Aisha Murthy,Computer Science and Engineering,2,68,81,74,60,78,94,30
+CIMS260820,Varun S,Cyber Security,2,88,93,94,93,89,83,27
+CIMS260821,Riya Nair,Computer Science,3,30,42,38,45,27,55,24
+CIMS260822,Nikhil Patel,Information Science,3,52,41,46,35,47,55,27
+CIMS260823,Swathi Naik,Electronics,3,58,74,82,75,76,100,19
+CIMS260824,Harish M,Electrical,3,62,56,82,81,66,50,28
+CIMS260825,Sahana Rao,Mechanical,3,80,76,81,56,60,48,28
+CIMS260826,Akash Hegde,Civil,3,53,53,55,88,94,49,19
+CIMS260827,Deepa Bhat,Artificial Intelligence,3,56,63,51,78,44,67,19
+CIMS260828,Pranav Pai,Data Science,3,73,89,74,48,90,100,19
+CIMS260829,Shreya G,Computer Science and Engineering,3,48,63,71,76,86,97,27
+CIMS260830,Abhishek Iyer,Cyber Security,3,99,91,94,95,93,96,19
+CIMS260831,Bhavana Das,Computer Science,4,48,32,36,29,25,76,23
+CIMS260832,Darshan Kulkarni,Information Science,4,51,50,55,52,51,99,14
+CIMS260833,Keerthana P,Electronics,4,64,72,63,64,76,83,20
+CIMS260834,Mohan Shetty,Electrical,4,61,72,55,71,78,54,27
+CIMS260835,Nandini Singh,Mechanical,4,72,64,64,82,67,83,18
+CIMS260836,Tejas Khan,Civil,4,86,77,83,90,90,69,19
+CIMS260837,Lavanya R,Artificial Intelligence,4,75,90,62,88,89,64,22
+CIMS260838,Suresh Kumar,Data Science,4,69,46,84,62,78,67,20
+CIMS260839,Apoorva Verma,Computer Science and Engineering,4,46,59,76,55,50,58,12
+CIMS260840,Yash Gupta,Cyber Security,4,93,96,91,93,93,71,23
+CIMS260841,Rashmi Acharya,Computer Science,5,44,47,27,39,40,85,12
+CIMS260842,Chandan Sharma,Information Science,5,44,41,51,55,33,91,14
+CIMS260843,Aditi Gowda,Electronics,5,73,76,63,78,78,76,17
+CIMS260844,Girish Menon,Electrical,5,56,77,62,78,61,52,18
+CIMS260845,Tanvi Jain,Mechanical,5,73,68,80,65,72,64,18
+CIMS260846,Madhav N,Civil,5,79,61,83,79,92,78,14
+CIMS260847,Sowmya Reddy,Artificial Intelligence,5,88,53,72,67,44,71,13
+CIMS260848,Rakesh Joshi,Data Science,5,75,79,83,85,80,92,18
+CIMS260849,Nisha Murthy,Computer Science and Engineering,5,84,69,76,91,53,98,20
+CIMS260850,Chetan S,Cyber Security,5,89,92,90,88,91,64,21
+CIMS260851,Aarav Shetty,Computer Science,6,38,45,21,30,36,68,26
+CIMS260852,Ananya Singh,Information Science,6,55,45,32,49,53,80,24
+CIMS260853,Rahul Khan,Electronics,6,78,73,57,58,61,64,16
+CIMS260854,Priya R,Electrical,6,66,68,78,73,61,56,25
+CIMS260855,Sneha Kumar,Mechanical,6,67,57,69,81,79,61,29
+CIMS260856,Arjun Verma,Civil,6,66,60,64,48,85,51,14
+CIMS260857,Meera Gupta,Artificial Intelligence,6,76,54,74,84,67,80,18
+CIMS260858,Kiran Acharya,Data Science,6,62,80,87,83,61,90,26
+CIMS260859,Divya Sharma,Computer Science and Engineering,6,90,78,87,44,89,48,19
+CIMS260860,Rohit Gowda,Cyber Security,6,93,90,98,96,94,89,25
+CIMS260861,Pooja Menon,Computer Science,7,43,43,33,19,20,85,22
+CIMS260862,Vikram Jain,Information Science,7,39,32,34,43,36,71,19
+CIMS260863,Neha N,Electronics,7,72,64,61,64,80,69,13
+CIMS260864,Aditya Reddy,Electrical,7,66,68,82,67,63,88,23
+CIMS260865,Kavya Joshi,Mechanical,7,68,82,62,81,67,71,13
+CIMS260866,Sanjay Murthy,Civil,7,77,70,65,58,93,58,23
+CIMS260867,Ishita S,Artificial Intelligence,7,56,94,75,69,60,74,25
+CIMS260868,Manoj Nair,Data Science,7,63,75,49,62,75,60,12
+CIMS260869,Aisha Patel,Computer Science and Engineering,7,42,72,85,89,61,60,23
+CIMS260870,Varun Naik,Cyber Security,7,92,96,94,96,95,80,28
+CIMS260871,Riya M,Computer Science,8,45,26,37,38,35,65,13
+CIMS260872,Nikhil Rao,Information Science,8,55,41,33,44,32,99,14
+CIMS260873,Swathi Hegde,Electronics,8,55,71,69,65,78,74,15
+CIMS260874,Harish Bhat,Electrical,8,61,65,59,62,73,69,26
+CIMS260875,Sahana Pai,Mechanical,8,71,78,77,81,72,75,20
+CIMS260876,Akash G,Civil,8,60,74,64,94,64,83,14
+CIMS260877,Deepa Iyer,Artificial Intelligence,8,71,90,75,53,81,73,18
+CIMS260878,Pranav Das,Data Science,8,48,48,55,64,77,71,20
+CIMS260879,Shreya Kulkarni,Computer Science and Engineering,8,64,88,61,44,73,52,30
+CIMS260880,Abhishek P,Cyber Security,8,93,89,89,94,90,81,14
+CIMS260881,Bhavana Shetty,Computer Science,1,31,36,38,47,20,68,18
+CIMS260882,Darshan Singh,Information Science,1,46,33,32,43,55,79,13
+CIMS260883,Keerthana Khan,Electronics,1,77,60,79,79,78,93,21
+CIMS260884,Mohan R,Electrical,1,81,70,71,60,78,85,20
+CIMS260885,Nandini Kumar,Mechanical,1,56,79,59,78,81,87,24
+CIMS260886,Tejas Verma,Civil,1,65,49,72,58,71,86,25
+CIMS260887,Lavanya Gupta,Artificial Intelligence,1,68,49,61,94,87,70,25
+CIMS260888,Suresh Acharya,Data Science,1,46,50,84,70,78,97,18
+CIMS260889,Apoorva Sharma,Computer Science and Engineering,1,46,53,84,89,87,69,29
+CIMS260890,Yash Gowda,Cyber Security,1,91,91,98,98,98,58,16
+CIMS260891,Rashmi Menon,Computer Science,2,47,29,25,44,38,79,20
+CIMS260892,Chandan Jain,Information Science,2,49,56,51,50,47,83,30
+CIMS260893,Aditi N,Electronics,2,69,64,60,76,77,48,15
+CIMS260894,Girish Reddy,Electrical,2,59,73,71,61,68,94,12
+CIMS260895,Tanvi Joshi,Mechanical,2,69,67,55,66,79,71,17
+CIMS260896,Madhav Murthy,Civil,2,70,46,72,55,42,94,24
+CIMS260897,Sowmya S,Artificial Intelligence,2,71,55,60,48,46,91,23
+CIMS260898,Rakesh Nair,Data Science,2,66,79,48,76,51,58,15
+CIMS260899,Nisha Patel,Computer Science and Engineering,2,91,60,50,42,54,64,20
+CIMS260900,Chetan Naik,Cyber Security,2,88,97,88,95,93,56,19
+CIMS260901,Aarav R,Computer Science,3,20,39,33,26,30,90,15
+CIMS260902,Ananya Kumar,Information Science,3,41,54,58,40,45,77,25
+CIMS260903,Rahul Verma,Electronics,3,57,70,70,63,79,90,22
+CIMS260904,Priya Gupta,Electrical,3,60,78,58,72,67,94,29
+CIMS260905,Sneha Acharya,Mechanical,3,59,76,70,62,75,67,12
+CIMS260906,Arjun Sharma,Civil,3,77,46,73,88,91,96,29
+CIMS260907,Meera Gowda,Artificial Intelligence,3,90,72,93,80,75,55,29
+CIMS260908,Kiran Menon,Data Science,3,81,71,93,84,84,52,20
+CIMS260909,Divya Jain,Computer Science and Engineering,3,75,46,52,75,61,67,14
+CIMS260910,Rohit N,Cyber Security,3,97,93,89,94,88,81,16
+CIMS260911,Pooja Reddy,Computer Science,4,42,22,24,20,18,67,27
+CIMS260912,Vikram Joshi,Information Science,4,41,53,53,45,57,96,20
+CIMS260913,Neha Murthy,Electronics,4,59,55,76,61,58,73,15
+CIMS260914,Aditya S,Electrical,4,67,73,82,61,56,83,26
+CIMS260915,Kavya Nair,Mechanical,4,70,59,71,78,67,50,30
+CIMS260916,Sanjay Patel,Civil,4,59,59,62,89,91,97,15
+CIMS260917,Ishita Naik,Artificial Intelligence,4,83,52,46,71,82,74,27
+CIMS260918,Manoj M,Data Science,4,62,68,79,92,91,86,27
+CIMS260919,Aisha Rao,Computer Science and Engineering,4,88,82,94,45,85,50,25
+CIMS260920,Varun Hegde,Cyber Security,4,89,92,90,95,89,53,23
+CIMS260921,Riya Bhat,Computer Science,5,25,35,45,21,33,80,18
+CIMS260922,Nikhil Pai,Information Science,5,36,37,34,42,51,83,18
+CIMS260923,Swathi G,Electronics,5,72,64,67,71,80,64,28
+CIMS260924,Harish Iyer,Electrical,5,68,73,74,71,79,89,12
+CIMS260925,Sahana Das,Mechanical,5,55,58,61,60,75,58,13
+CIMS260926,Akash Kulkarni,Civil,5,88,71,45,69,75,69,26
+CIMS260927,Deepa P,Artificial Intelligence,5,75,56,80,82,63,90,23
+CIMS260928,Pranav Shetty,Data Science,5,81,67,59,81,81,91,14
+CIMS260929,Shreya Singh,Computer Science and Engineering,5,68,75,76,94,46,85,29
+CIMS260930,Abhishek Khan,Cyber Security,5,88,88,97,93,88,74,19
+CIMS260931,Bhavana R,Computer Science,6,25,21,41,18,45,73,24
+CIMS260932,Darshan Kumar,Information Science,6,51,34,49,53,34,79,30
+CIMS260933,Keerthana Verma,Electronics,6,57,76,81,59,63,61,28
+CIMS260934,Mohan Gupta,Electrical,6,67,57,76,55,82,48,21
+CIMS260935,Nandini Acharya,Mechanical,6,78,64,65,59,64,84,26
+CIMS260936,Tejas Sharma,Civil,6,77,90,57,76,43,70,19
+CIMS260937,Lavanya Gowda,Artificial Intelligence,6,61,88,86,93,78,100,22
+CIMS260938,Suresh Menon,Data Science,6,56,45,94,77,83,51,25
+CIMS260939,Apoorva Jain,Computer Science and Engineering,6,92,66,61,53,46,86,20
+CIMS260940,Yash N,Cyber Security,6,93,99,97,97,88,85,29
+CIMS260941,Rashmi Reddy,Computer Science,7,23,20,48,47,26,98,17
+CIMS260942,Chandan Joshi,Information Science,7,35,54,38,37,37,98,23
+CIMS260943,Aditi Murthy,Electronics,7,71,70,65,82,68,99,26
+CIMS260944,Girish S,Electrical,7,75,60,69,70,82,50,15
+CIMS260945,Tanvi Nair,Mechanical,7,72,72,70,79,79,53,25
+CIMS260946,Madhav Patel,Civil,7,55,55,60,42,56,80,29
+CIMS260947,Sowmya Naik,Artificial Intelligence,7,84,92,49,90,55,92,30
+CIMS260948,Rakesh M,Data Science,7,84,60,92,43,65,93,16
+CIMS260949,Nisha Rao,Computer Science and Engineering,7,66,94,66,84,47,53,18
+CIMS260950,Chetan Hegde,Cyber Security,7,90,91,98,99,88,66,12
+CIMS260951,Aarav Gupta,Computer Science,8,19,35,34,48,45,77,25
+CIMS260952,Ananya Acharya,Information Science,8,39,35,45,47,41,50,23
+CIMS260953,Rahul Sharma,Electronics,8,76,66,59,66,61,51,22
+CIMS260954,Priya Gowda,Electrical,8,71,66,74,71,81,97,27
+CIMS260955,Sneha Menon,Mechanical,8,57,76,73,71,58,52,20
+CIMS260956,Arjun Jain,Civil,8,42,70,59,83,53,84,28
+CIMS260957,Meera N,Artificial Intelligence,8,92,71,55,46,65,67,19
+CIMS260958,Kiran Reddy,Data Science,8,71,68,52,49,82,56,24
+CIMS260959,Divya Joshi,Computer Science and Engineering,8,81,92,66,66,89,74,27
+CIMS260960,Rohit Murthy,Cyber Security,8,98,97,94,99,89,84,21
+CIMS260961,Pooja S,Computer Science,1,42,39,25,46,26,87,24
+CIMS260962,Vikram Nair,Information Science,1,40,57,35,57,33,69,16
+CIMS260963,Neha Patel,Electronics,1,56,70,81,69,78,63,19
+CIMS260964,Aditya Naik,Electrical,1,82,57,75,58,55,92,20
+CIMS260965,Kavya M,Mechanical,1,61,76,57,73,72,84,27
+CIMS260966,Sanjay Rao,Civil,1,55,71,44,90,69,91,23
+CIMS260967,Ishita Hegde,Artificial Intelligence,1,92,86,92,70,49,67,15
+CIMS260968,Manoj Bhat,Data Science,1,92,42,74,85,83,81,29
+CIMS260969,Aisha Pai,Computer Science and Engineering,1,61,45,47,60,90,84,18
+CIMS260970,Varun G,Cyber Security,1,92,98,99,97,97,100,16
+CIMS260971,Riya Iyer,Computer Science,2,26,26,23,22,45,58,19
+CIMS260972,Nikhil Das,Information Science,2,53,42,36,46,46,81,16
+CIMS260973,Swathi Kulkarni,Electronics,2,80,57,61,71,66,94,27
+CIMS260974,Harish P,Electrical,2,60,82,70,82,75,75,24
+CIMS260975,Sahana Shetty,Mechanical,2,65,81,78,74,61,71,18
+CIMS260976,Akash Singh,Civil,2,56,71,69,62,85,86,27
+CIMS260977,Deepa Khan,Artificial Intelligence,2,53,72,67,54,93,72,25
+CIMS260978,Pranav R,Data Science,2,52,46,73,84,80,99,13
+CIMS260979,Shreya Kumar,Computer Science and Engineering,2,82,82,51,83,66,56,29
+CIMS260980,Abhishek Verma,Cyber Security,2,97,96,92,99,92,86,19
+CIMS260981,Bhavana Gupta,Computer Science,3,45,35,30,38,37,67,25
+CIMS260982,Darshan Acharya,Information Science,3,39,42,50,41,58,77,14
+CIMS260983,Keerthana Sharma,Electronics,3,78,57,67,79,64,87,24
+CIMS260984,Mohan Gowda,Electrical,3,77,59,73,80,57,64,15
+CIMS260985,Nandini Menon,Mechanical,3,68,69,62,77,61,67,17
+CIMS260986,Tejas Jain,Civil,3,42,64,71,72,49,64,13
+CIMS260987,Lavanya N,Artificial Intelligence,3,76,93,75,79,70,98,13
+CIMS260988,Suresh Reddy,Data Science,3,64,87,77,88,89,65,15
+CIMS260989,Apoorva Joshi,Computer Science and Engineering,3,61,80,65,73,46,72,17
+CIMS260990,Yash Murthy,Cyber Security,3,97,95,89,88,88,57,14
+CIMS260991,Rashmi S,Computer Science,4,21,30,33,39,20,89,23
+CIMS260992,Chandan Nair,Information Science,4,46,33,49,49,38,62,15
+CIMS260993,Aditi Patel,Electronics,4,70,58,80,64,69,71,25
+CIMS260994,Girish Naik,Electrical,4,69,67,69,76,80,50,13
+CIMS260995,Tanvi M,Mechanical,4,66,59,75,70,67,67,17
+CIMS260996,Madhav Rao,Civil,4,82,86,83,65,56,55,19
+CIMS260997,Sowmya Hegde,Artificial Intelligence,4,44,92,75,69,49,76,21
+CIMS260998,Rakesh Bhat,Data Science,4,93,60,50,80,67,60,12
+CIMS260999,Nisha Pai,Computer Science and Engineering,4,80,45,65,83,44,90,27
+CIMS261000,Chetan G,Cyber Security,4,97,92,96,91,91,52,22
